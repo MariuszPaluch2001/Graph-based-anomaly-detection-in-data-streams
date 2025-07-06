@@ -1,0 +1,89 @@
+{
+    "DESCRIPTION": "CASE1. SIMULATION WITH ONE DEGRADATION NODE AFECTING 3 OTHER NODES AND \nONE COLD RESERVE NODE IMPROVING ONE NODE.",
+    "NV": 5,
+    "EDGES": [
+        [1, 0],
+        [3, 1],
+        [4, 0],
+        [4, 1],
+        [4, 2]
+    ],
+    "K": [
+        {"from": 1, "to": 0, "a_from": 1, "a_to": 0, "val": -5},
+        {"from": 1, "to": 0, "a_from": 1, "a_to": 1, "val": -5},
+        {"from": 1, "to": 0, "a_from": 2, "a_to": 2, "val": -5},
+
+        {"from": 3, "to": 1, "a_from": 0, "a_to": 0, "val": -5},
+        {"from": 3, "to": 1, "a_from": 1, "a_to": 1, "val": -5},
+        {"from": 3, "to": 1, "a_from": 2, "a_to": 2, "val": -5},
+
+        {"from": 4, "to": 0, "a_from": 0, "a_to": 0, "val": 4},
+        {"from": 4, "to": 0, "a_from": 1, "a_to": 1, "val": 4},
+        {"from": 4, "to": 0, "a_from": 2, "a_to": 2, "val": 6},
+
+        {"from": 4, "to": 1, "a_from": 0, "a_to": 0, "val": 6},
+        {"from": 4, "to": 1, "a_from": 1, "a_to": 1, "val": 2},
+        {"from": 4, "to": 1, "a_from": 2, "a_to": 2, "val": 5},
+
+        {"from": 4, "to": 2, "a_from": 0, "a_to": 0, "val": 1},
+        {"from": 4, "to": 2, "a_from": 1, "a_to": 1, "val": 6},
+        {"from": 4, "to": 2, "a_from": 2, "a_to": 2, "val": 7}
+    ],
+    "F": [
+        {"from": 4, "to": 0, "a_from": 0, "a_to": 0, "val": 1},
+        {"from": 4, "to": 0, "a_from": 1, "a_to": 1, "val": 3},
+        {"from": 4, "to": 0, "a_from": 2, "a_to": 2, "val": 4},
+
+        {"from": 4, "to": 1, "a_from": 0, "a_to": 0, "val": 2},
+        {"from": 4, "to": 1, "a_from": 1, "a_to": 1, "val": 3},
+        {"from": 4, "to": 1, "a_from": 2, "a_to": 2, "val": 2},
+
+        {"from": 4, "to": 2, "a_from": 0, "a_to": 0, "val": 2},
+        {"from": 4, "to": 2, "a_from": 1, "a_to": 1, "val": 3},
+        {"from": 4, "to": 2, "a_from": 2, "a_to": 2, "val": 3}
+    ],
+    "G": [
+        {"from": 1, "to": 0, "a_from": 1, "a_to": 0, "val": 3},
+        {"from": 1, "to": 0, "a_from": 1, "a_to": 1, "val": 2},
+        {"from": 1, "to": 0, "a_from": 2, "a_to": 2, "val": 4},
+
+        {"from": 3, "to": 1, "a_from": 0, "a_to": 0, "val": 3},
+        {"from": 3, "to": 1, "a_from": 1, "a_to": 1, "val": 4},
+        {"from": 3, "to": 1, "a_from": 2, "a_to": 2, "val": 3}
+    ],
+    "C": [],
+    "X": [
+        [0.9, 0.92, 0.91],
+        [0.98, 0.89, 0.95],
+        [0.99, 0.95, 0.92],
+        [0.91, 0.88, 0.91],
+        [0.95, 0.96, 0.91]
+    ],
+    "H": [
+        ["sum", "sum", "sum"],
+        ["sum", "sum", "sum"],
+        ["sum", "sum", "sum"],
+        ["sum", "sum", "sum"],
+        ["sum", "sum", "sum"]
+    ],
+    "LABELS": {
+        "NODES": {
+            "0": {
+                "ANOMALIES": [[14, 55]],
+                "LEN": 56
+            },
+            "1": {
+                "ANOMALIES": [
+                    [26, 29],
+                    [32, 38],
+                    [40, 45]
+                ],
+                "LEN": 46
+            },
+            "2": {
+                "ANOMALIES": [[3, 37]],
+                "LEN": 38
+            }
+        }
+    }
+}

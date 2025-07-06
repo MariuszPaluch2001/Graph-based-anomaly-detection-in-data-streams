@@ -1,0 +1,103 @@
+{
+    "DESCRIPTION": "CASE4. ",
+    "NV": 7,
+    "EDGES": [
+        [1, 0],
+        [2, 0],
+        [3, 0],
+        [0, 4],
+        [6, 4],
+        [4, 5],
+        [5, 5]
+    ],
+    "K": [
+        {"from": 1, "to": 0, "a_from": 0, "a_to": 0, "val": -3},
+        {"from": 1, "to": 0, "a_from": 1, "a_to": 1, "val": -3},
+        {"from": 1, "to": 0, "a_from": 2, "a_to": 2, "val": -3},
+
+        {"from": 2, "to": 0, "a_from": 0, "a_to": 0, "val": 6},
+        {"from": 2, "to": 0, "a_from": 1, "a_to": 1, "val": 5},
+        {"from": 2, "to": 0, "a_from": 2, "a_to": 2, "val": 3},
+
+        {"from": 3, "to": 0, "a_from": 0, "a_to": 0, "val": -2},
+        {"from": 3, "to": 0, "a_from": 1, "a_to": 1, "val": -3},
+        {"from": 3, "to": 0, "a_from": 2, "a_to": 2, "val": -4},
+
+        {"from": 0, "to": 4, "a_from": 0, "a_to": 0, "val": 1},
+        {"from": 0, "to": 4, "a_from": 1, "a_to": 1, "val": 1},
+        {"from": 0, "to": 4, "a_from": 2, "a_to": 2, "val": 1},
+
+        {"from": 6, "to": 4, "a_from": 0, "a_to": 0, "val": -1},
+        {"from": 6, "to": 4, "a_from": 1, "a_to": 1, "val": -1},
+        {"from": 6, "to": 4, "a_from": 2, "a_to": 2, "val": -1},
+
+        {"from": 4, "to": 5, "a_from": 0, "a_to": 0, "val": 2},
+        {"from": 4, "to": 5, "a_from": 1, "a_to": 1, "val": 2},
+        {"from": 4, "to": 5, "a_from": 2, "a_to": 2, "val": 2},
+
+        {"from": 5, "to": 5, "a_from": 0, "a_to": 0, "val": -1.9},
+        {"from": 5, "to": 5, "a_from": 1, "a_to": 1, "val": -1.9},
+        {"from": 5, "to": 5, "a_from": 2, "a_to": 2, "val": -1.5}
+    ],
+    "F": [
+        {"from": 2, "to": 0, "a_from": 0, "a_to": 0, "val": 7},
+        {"from": 2, "to": 0, "a_from": 1, "a_to": 1, "val": 7},
+        {"from": 2, "to": 0, "a_from": 2, "a_to": 2, "val": 7},
+
+        {"from": 0, "to": 4, "a_from": 0, "a_to": 0, "val": 1},
+        {"from": 0, "to": 4, "a_from": 1, "a_to": 1, "val": 1},
+        {"from": 0, "to": 4, "a_from": 2, "a_to": 2, "val": 1},
+
+        {"from": 4, "to": 5, "a_from": 0, "a_to": 0, "val": 1},
+        {"from": 4, "to": 5, "a_from": 1, "a_to": 1, "val": 1},
+        {"from": 4, "to": 5, "a_from": 2, "a_to": 2, "val": 1}
+    ],
+    "G": [
+        {"from": 1, "to": 0, "a_from": 0, "a_to": 0, "val": 2},
+        {"from": 1, "to": 0, "a_from": 1, "a_to": 1, "val": 2},
+        {"from": 1, "to": 0, "a_from": 2, "a_to": 2, "val": 2},
+
+        {"from": 3, "to": 0, "a_from": 0, "a_to": 0, "val": 1},
+        {"from": 3, "to": 0, "a_from": 1, "a_to": 1, "val": 1},
+        {"from": 3, "to": 0, "a_from": 2, "a_to": 2, "val": 1},
+
+        {"from": 6, "to": 4, "a_from": 0, "a_to": 0, "val": 1},
+        {"from": 6, "to": 4, "a_from": 1, "a_to": 1, "val": 1},
+        {"from": 6, "to": 4, "a_from": 2, "a_to": 2, "val": 1}
+    ],
+    "C": [],
+    "X": [
+        [0.918, 0.9, 0.894],
+        [0.897, 0.935, 0.96],
+        [0.914, 0.906, 0.89],
+        [0.969, 0.892, 0.911],
+        [0.887, 0.939, 0.92],
+        [0.919, 0.919, 0.916],
+        [0.945, 0.947, 0.925]
+    ],
+    "H": [
+        ["mean", "sum", "sum"],
+        ["sum", "mean", "sum"],
+        ["mean", "sum", "mean"],
+        ["sum", "mean", "sum"],
+        ["mean", "sum", "mean"],
+        ["mean", "sum", "mean"],
+        ["sum", "sum", "mean"]
+    ],
+    "LABELS": {
+        "NODES": {
+            "0": {
+                "ANOMALIES": [[50, 279]],
+                "LEN": 280
+            },
+            "4": {
+                "ANOMALIES": [[100, 279]],
+                "LEN": 280
+            },
+            "5": {
+                "ANOMALIES": [[100, 279]],
+                "LEN": 280
+            }
+        }
+    }
+}
