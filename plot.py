@@ -4,17 +4,35 @@ import networkx as nx
 from network import Network
 
 
-def plot_scalarize(scal, threshold, service_number):
-    plt.plot(scal)
-    plt.axhline(y=threshold, color="r", linestyle="-")
+def plot_scalarize(scal, As, Is, Cs, threshold, service_number):
+    plt.plot(scal, label="Scal")
+    plt.axhline(y=threshold, color="r", linestyle="-", label="Thr")
+    plt.plot(As, label="A")
+    plt.plot(Is, label="I")
+    plt.plot(Cs, label="C")
+    plt.legend(bbox_to_anchor=(1.05, 1), loc='upper left')    
+    plt.subplots_adjust(right=0.80)
     plt.title(f"Mikroserwis {service_number}")
     plt.xlabel("Czas")
     plt.ylabel("Wartość skalaryzacji")
-    plt.show()
+    plt.savefig(f"results/scal-{service_number}.png")
+    plt.clf()
 
-
+def plot_structure(loc_centr, in_centr, service_number):
+    ax = plt.gca()
+    ax.set_ylim([0, 1])
+    plt.plot(loc_centr, label="C_in")
+    plt.plot(in_centr, label="C_r")
+    plt.legend(bbox_to_anchor=(1.05, 1), loc='upper left')    
+    plt.subplots_adjust(right=0.80)
+    plt.title(f"Mikroserwis {service_number}")
+    plt.xlabel("Czas")
+    plt.ylabel("Wartość aspektu")
+    plt.savefig(f"results/structure-{service_number}.png")
+    plt.clf()
+    
 def plot_network(net: Network):
-    G = net.network
+    G = net.graph
     pos = nx.spring_layout(G)
 
     nx.draw_networkx_nodes(G, pos)

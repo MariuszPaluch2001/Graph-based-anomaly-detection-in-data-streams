@@ -2,8 +2,8 @@ import numpy as np
 
 
 def scalarize(points, reference, eps):
-    return -(
-        np.min(points - reference, axis=1) + eps * np.sum(points - reference, axis=1)
+    return -np.min(points - reference, axis=1) + eps * np.sum(
+        np.abs(points - reference), axis=1
     )
 
 
